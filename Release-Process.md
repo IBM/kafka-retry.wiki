@@ -1,4 +1,4 @@
-Tagging and release builds is performed using the [Nebula Release plugin](https://github.com/nebula-plugins/nebula-release-plugin), which in turn makes use of the [Grgit plugin](https://github.com/ajoberstar/grgit) for Git/GitHub interaction. For information on GitHub authentication see [here](http://ajoberstar.org/grgit/grgit-authentication.html). Changes are only ever delivered to the `main` branch.
+Tagging and releasing builds is performed using the [Nebula Release plugin](https://github.com/nebula-plugins/nebula-release-plugin), which in turn makes use of the [Grgit plugin](https://github.com/ajoberstar/grgit) for Git/GitHub interaction. For information on GitHub authentication see [here](http://ajoberstar.org/grgit/grgit-authentication.html). Changes are only ever delivered to the `main` branch.
 
 ## Candidate Builds
 Tag a candidate build by running `./gradlew candidate` in the Git repository. Ensure that all required commits have been pushed to origin before running this command. To authenticate, export `GRGIT_USER` and `GRGIT_PASS` with your GitHub username and password, respectively.
